@@ -15,7 +15,7 @@ easings, SVG support, and scrolling.
 
 ### Download
 
-[Download Velocity](https://raw.githubusercontent.com/julianshapiro/velocity/develop/velocity.min.js),
+[Download Velocity](https://raw.githubusercontent.com/julianshapiro/velocity/master/velocity.min.js),
 include it on your page, then read the documentation for how to use it. If
 moving over from jQuery animations, then it will work for most situations by
 simply changing `.animate` to `.velocity`.
