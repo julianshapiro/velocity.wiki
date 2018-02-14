@@ -8,10 +8,11 @@ Pass the progress option a callback function to be repeatedly triggered througho
 
 The callback is passed the element array as both its context and its first argument. To access these elements individually, you must iterate over the array. This array also has `.velocity(...)` available on it for addressing directly. Further, it's passed: complete, remaining, tweenValue, and activeCall:
 
-complete: The call's completion percentage (as a decimal value, for example `0.5` means 50% through).
-remaining: How much time remains until the call completes (in ms).
-tweenValue: The current value of the dummy `tween` animation property, which can optionally be passed into a Velocity call. The utility of passing in the `tween` animation property is that it allows you to then capture the exact value of its tween progression via the progress callback. This dummy property, like all other Velocity animation properties, is subject to the call's easing behavior. Leveraging this `tween` property allows you to turn Velocity into a custom tweening engine so that you animate the change of arbitrary DOM properties.
-activeCall: An `AnimationCall` (see index.d.ts in the source for full details). The most useful members of this object are `.element` for the current element, and `.timeStart` for when it began (for accuracy this is relative to the page load and not a timestamp).
+* elements: An array-like list of elements that can be used for chaining etc.
+* complete: The call's completion percentage (as a decimal value, for example `0.5` means 50% through).
+* remaining: How much time remains until the call completes (in ms).
+* tweenValue: The current value of the dummy `tween` animation property, which can optionally be passed into a Velocity call. The utility of passing in the `tween` animation property is that it allows you to then capture the exact value of its tween progression via the progress callback. This dummy property, like all other Velocity animation properties, is subject to the call's easing behavior. Leveraging this `tween` property allows you to turn Velocity into a custom tweening engine so that you animate the change of arbitrary DOM properties.
+* activeCall: An `AnimationCall` (see index.d.ts in the source for full details). The most useful members of this object are `.element` for the current element, and `.timeStart` for when it began (for accuracy this is relative to the page load and not a timestamp).
 
 ```javascript
 element.velocity({
