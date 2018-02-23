@@ -21,15 +21,12 @@ or
 
 ## Values 
 
-Velocity supports the px, em, rem, %, deg, and vw/vh units. If you do not provide a unit, an appropriate one is automatically assigned - usually px, but deg in the case of rotateZ for example.
-
-Velocity supports four value operators: +, -, *, and /. You may suffix an equals sign onto any one of them to perform relative math operations.
+Velocity supports the px, em, rem, %, deg, and vw/vh units. If you do not provide a unit, an appropriate one is automatically assigned if required - usually px, but deg in the case of rotateZ for example.
 
 ```javascript
 $element.velocity({
     top: 50, // Defaults to the px unit type
     left: "50%",
-    width: "+=5rem", // Add 5rem to the current rem value
     height: "*=2" // Double the current height
 });
 ```
