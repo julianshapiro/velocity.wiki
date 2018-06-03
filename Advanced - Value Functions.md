@@ -10,16 +10,18 @@ The value returned by the function is used as the property value:
 
 ```javascript
 element.velocity({
-    opacity: function() { return Math.random() }
+    opacity: function() {
+        return Math.random();
+    }
 });
 ```
 
-Value functions are passed the iterating element as their context, plus a first argument containing the element's index within the set, a second argument containing the total length of the set, and a third argument containing an array of all the elements. By using these values, visual offseting can be achieved:
+Value functions are passed the iterating element as their context, plus a first argument containing the element's index within the set, a second argument containing the total length of the set, a third argument containing an array of all the elements, and a fourth argument containing the name of the property it is used on. By using these values, visual offseting can be achieved:
 
 ```javascript
 element.velocity({
-    top: function(i, total, elements) {
-        /* Generate top value. */
+    top: function(i, total, elements, propertyName) {
+        // Generate the top value.
         return i * 10;
     }
 });

@@ -10,7 +10,7 @@ As with complete, the begin callback is executed once per call, even if multiple
 
 The callback is passed the element array as both its context and its first argument. To access these elements individually, you must iterate over the array. This array also has `.velocity(...)` available on it for addressing directly.
 
-The second argument is passed an `AnimationCall` object (see index.d.ts in the source for full details). The most useful member of this is the `.element` member, which will be the first element to animate from the element array (not necessarily the first entry in the array).
+The second argument is passed an `AnimationCall` object (see velocity.d.ts in the source for full details). The most useful member of this is the `.element` member, which will be the first element to animate from the element array (not necessarily the first entry in the array).
 
 ```javascript
 element.velocity({

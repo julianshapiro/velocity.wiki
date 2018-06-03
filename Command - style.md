@@ -4,9 +4,6 @@
 
 # Command - Style
 
-The `"style"` command allows you to set or get a property on an element while maintaining Velocity's internal cache.
+The `"style"` command is a synonym for the `"property"` command.
 
-```javascript
-element.velocity("style", "opacity", 0.5);
-element.velocity("style", { opacity: 0.5, height: "10em" });
-```
+While most people will be using Velocity on CSS styles, Velocity itself fully supports SVG properties, plus any other properties of any other Elements that people wish to add.

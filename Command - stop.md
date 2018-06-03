@@ -73,3 +73,7 @@ var widthResult = element
     .velocity({ width: 100 });
 widthResult.velocity({ height: 200 });
 ```
+
+## Difference to `finish`
+
+While the `stop` command will immediately stop a running animation, the `finish` command will also change the element values to match the final values of the animation.

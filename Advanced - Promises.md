@@ -19,4 +19,4 @@ elements.velocity(element, { opacity: 0.5 })
 
 The returned promise is resolved when the call's animation completes, regardless of whether it completed on its own or prematurely due to the user calling the `"stop"` command. The resolve function is passed the element array as both its context and its first argument. To access these elements individually, you must iterate over the array.
 
-Conversely, the promise is rejected when an invalid first argument is passed into a Velocity call (e.g. an empty properties object or a Velocity command that does not exist).
+Conversely, the promise is rejected when an invalid first argument is passed into a Velocity call (e.g. an empty properties object or a string command that does not exist).

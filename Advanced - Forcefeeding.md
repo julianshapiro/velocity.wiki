@@ -32,5 +32,3 @@ element
 ```
 
 Forcefeeding is invaluable in high-stress situations - in which heavy DOM querying can greatly impact framerate. However, in most low-stress UI animation, forcefeeding is an unnecessary optimization.
-
-Note: Forcefeeding a hook's subproperty will default that hook's non-animated subproperties to their zero-values.

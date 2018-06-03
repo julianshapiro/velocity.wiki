@@ -4,7 +4,7 @@
 
 # Command - Tween
 
-The `"tween"` command allows you to get the value of an animation at a specific point in time without having to run the animation. Because this is not an active animation, it will use the current properties on that element, so forcefeeding is strongly advised.
+The `"tween"` command allows you to get the value of an animation at a specific point in time without having to run the animation. Because this is not an active animation, it will use the current properties on that element, so [forcefeeding](Advanced - Forcefeeding.md) is strongly advised.
 
 ```javascript
 element.velocity("tween", 0.5, { opacity: [0, 1] }; // returns 0.5
