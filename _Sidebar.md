@@ -1,52 +1,52 @@
-Velocity V2 Documentation
+## Velocity V2
 
-[About](https://github.com/julianshapiro/velocity/wiki/Home.md)
+[About](https://github.com/julianshapiro/velocity/wiki/Home)
 
 ### Basics
 
-* [Arguments](https://github.com/julianshapiro/velocity/wiki/Basic%20-%20Arguments.md)
-* [Chaining](https://github.com/julianshapiro/velocity/wiki/Basic%20-%20Chaining.md)
-* [Colors](https://github.com/julianshapiro/velocity/wiki/Basic%20-%20Colors.md)
-* [Properties](https://github.com/julianshapiro/velocity/wiki/Basic%20-%20Properties%20Map.md)
+* [Arguments](https://github.com/julianshapiro/velocity/wiki/Basic---Arguments)
+* [Chaining](https://github.com/julianshapiro/velocity/wiki/Basic---Chaining)
+* [Colors](https://github.com/julianshapiro/velocity/wiki/Basic---Colors)
+* [Properties](https://github.com/julianshapiro/velocity/wiki/Basic---Properties-Map)
 
 ### Options
 
-* [Begin](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Begin.md)
-* [Complete](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Complete.md)
-* [Delay](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Delay.md)
-* [Drag](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Drag.md)
-* [Duration](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Duration.md)
-* [Easing](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Easing.md)
-* [FPS Limit](https://github.com/julianshapiro/velocity/wiki/Option%20-%20FPS%20Limit.md)
-* [Loop](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Loop.md)
-* [Progress](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Progress.md)
-* [Queue](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Queue.md)
-* [Repeat](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Repeat.md)
-* [Speed](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Speed.md)
-* [Stagger](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Stagger.md)
-* [Sync](https://github.com/julianshapiro/velocity/wiki/Option%20-%20Sync.md)
-* [ScrolLeft](https://github.com/julianshapiro/velocity/wiki/Property%20-%20ScrolLeft.md)
-* [ScrollTop](https://github.com/julianshapiro/velocity/wiki/Property%20-%20ScrollTop.md)
-* [Tween](https://github.com/julianshapiro/velocity/wiki/Property%20-%20Tween.md)
+* [Begin](https://github.com/julianshapiro/velocity/wiki/Option---Begin)
+* [Complete](https://github.com/julianshapiro/velocity/wiki/Option---Complete)
+* [Delay](https://github.com/julianshapiro/velocity/wiki/Option---Delay)
+* [Drag](https://github.com/julianshapiro/velocity/wiki/Option---Drag)
+* [Duration](https://github.com/julianshapiro/velocity/wiki/Option---Duration)
+* [Easing](https://github.com/julianshapiro/velocity/wiki/Option---Easing)
+* [FPS Limit](https://github.com/julianshapiro/velocity/wiki/Option---FPS-Limit)
+* [Loop](https://github.com/julianshapiro/velocity/wiki/Option---Loop)
+* [Progress](https://github.com/julianshapiro/velocity/wiki/Option---Progress)
+* [Queue](https://github.com/julianshapiro/velocity/wiki/Option---Queue)
+* [Repeat](https://github.com/julianshapiro/velocity/wiki/Option---Repeat)
+* [Speed](https://github.com/julianshapiro/velocity/wiki/Option---Speed)
+* [Stagger](https://github.com/julianshapiro/velocity/wiki/Option---Stagger)
+* [Sync](https://github.com/julianshapiro/velocity/wiki/Option---Sync)
+* [ScrolLeft](https://github.com/julianshapiro/velocity/wiki/Property---ScrolLeft)
+* [ScrollTop](https://github.com/julianshapiro/velocity/wiki/Property---ScrollTop)
+* [Tween](https://github.com/julianshapiro/velocity/wiki/Property---Tween)
 
 ### Advanced
 
-* [Forcefeeding](https://github.com/julianshapiro/velocity/wiki/Advanced%20-%20Forcefeeding.md)
-* [Patch](https://github.com/julianshapiro/velocity/wiki/Advanced%20-%20Patch.md)
-* [Promises](https://github.com/julianshapiro/velocity/wiki/Advanced%20-%20Promises.md)
-* [Sequences](https://github.com/julianshapiro/velocity/wiki/Advanced%20-%20Sequences.md)
-* [Value Functions](https://github.com/julianshapiro/velocity/wiki/Advanced%20-%20Value%20Functions.md)
+* [Forcefeeding](https://github.com/julianshapiro/velocity/wiki/Advanced---Forcefeeding)
+* [Patch](https://github.com/julianshapiro/velocity/wiki/Advanced---Patch)
+* [Promises](https://github.com/julianshapiro/velocity/wiki/Advanced---Promises)
+* [Sequences](https://github.com/julianshapiro/velocity/wiki/Advanced---Sequences)
+* [Value Functions](https://github.com/julianshapiro/velocity/wiki/Advanced---Value-Functions)
 
 ### Commands
 
-* "[finish](https://github.com/julianshapiro/velocity/wiki/Command%20-%20finish.md)"
-* "[pause](https://github.com/julianshapiro/velocity/wiki/Command%20-%20pause.md)"
-* "[property](https://github.com/julianshapiro/velocity/wiki/Command%20-%20property.md)"
-* "[registerAction](https://github.com/julianshapiro/velocity/wiki/Command%20-%20registerAction.md)"
-* "[registerEasing](https://github.com/julianshapiro/velocity/wiki/Command%20-%20registerEasing.md)"
-* "[registerNormalization](https://github.com/julianshapiro/velocity/wiki/Command%20-%20registerNormalization.md)"
-* "[registerSequence](https://github.com/julianshapiro/velocity/wiki/Command%20-%20registerSequence.md)"
-* "[resume](https://github.com/julianshapiro/velocity/wiki/Command%20-%20resume.md)"
-* "[stop](https://github.com/julianshapiro/velocity/wiki/Command%20-%20stop.md)"
-* "[style](https://github.com/julianshapiro/velocity/wiki/Command%20-%20style.md)"
-* "[tween](https://github.com/julianshapiro/velocity/wiki/Command%20-%20tween.md)"
+* "[finish](https://github.com/julianshapiro/velocity/wiki/Command---finish)"
+* "[pause](https://github.com/julianshapiro/velocity/wiki/Command---pause)"
+* "[property](https://github.com/julianshapiro/velocity/wiki/Command---property)"
+* "[registerAction](https://github.com/julianshapiro/velocity/wiki/Command---registerAction)"
+* "[registerEasing](https://github.com/julianshapiro/velocity/wiki/Command---registerEasing)"
+* "[registerNormalization](https://github.com/julianshapiro/velocity/wiki/Command---registerNormalization)"
+* "[registerSequence](https://github.com/julianshapiro/velocity/wiki/Command---registerSequence)"
+* "[resume](https://github.com/julianshapiro/velocity/wiki/Command---resume)"
+* "[stop](https://github.com/julianshapiro/velocity/wiki/Command---stop)"
+* "[style](https://github.com/julianshapiro/velocity/wiki/Command---style)"
+* "[tween](https://github.com/julianshapiro/velocity/wiki/Command---tween)"
