@@ -29,3 +29,12 @@ IE11, Edge, Chrome, Safari, and Firefox. Most other browsers are based on those
 same browser engines. There is an extensive test suite, and Velocity uses
 standard Javascript code which should work in all modern browsers.
 
+### UI-Pack
+
+The UI-Pack with Velocity supplies a large number of animations designed to show, hide, or bring attention. These animations are taken from the excellent [animate.css](https://github.com/daneden/animate.css) project.
+
+If using the animations please do remember to import the correct file if not including it via a script tag:
+
+```javascript
+import "velocity-animate/velocity.ui.min.js";
+```
