@@ -2,7 +2,7 @@
 - NOTE: This documentation is for Velocity v2.
 ```
 
-# Property: ScrollTop
+# Property: ScrollLeft
 
 This is used to set the `scrollLeft` property on an element. Unlike other properties it currently only supports `px` and `%` units. Internally the `scrollLeft` property is a pixel value, so it will convert from a percentage if that is used.
 
