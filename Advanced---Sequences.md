@@ -5,7 +5,7 @@
 # Feature: Sequences 
 ## Definition
 
-Sequences are the new way to provide a more complicated animation to Velocity. Like a CSS animation they can provide multiple overlapping animations of different properties, and can also provide a default duration that is different to the global Velocity default duration - see the [registerSequence](Command - registerSequence.md) command for how to create them.
+Sequences are the new way to provide a more complicated animation to Velocity. Like a CSS animation they can provide multiple overlapping animations of different properties, and can also provide a default duration that is different to the global Velocity default duration - see the [registerSequence](../Command---registerSequence) command for how to create them.
 
 When a sequence is reversed it will play backwards as a perfect mirror to playing forwards, including any easings on individual steps of the animation sequence.
 
