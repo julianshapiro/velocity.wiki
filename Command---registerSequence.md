@@ -4,7 +4,7 @@
 
 # Command - RegisterSequence
 
-See the [Feature: Sequences](Feature - Sequences.md) page for details on how sequences work.
+See the [Advanced: Sequences](../Advanced---Sequences) page for details on how sequences work.
 
 This command allows you to register one or more named sequences for later use.
 
