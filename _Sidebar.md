@@ -25,7 +25,7 @@
 * [Speed](https://github.com/julianshapiro/velocity/wiki/Option---Speed)
 * [Stagger](https://github.com/julianshapiro/velocity/wiki/Option---Stagger)
 * [Sync](https://github.com/julianshapiro/velocity/wiki/Option---Sync)
-* [ScrolLeft](https://github.com/julianshapiro/velocity/wiki/Property---ScrolLeft)
+* [ScrollLeft](https://github.com/julianshapiro/velocity/wiki/Property---ScrollLeft)
 * [ScrollTop](https://github.com/julianshapiro/velocity/wiki/Property---ScrollTop)
 * [Tween](https://github.com/julianshapiro/velocity/wiki/Property---Tween)
 
