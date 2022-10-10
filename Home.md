@@ -15,7 +15,7 @@ easings, SVG support, and scrolling.
 
 ### Download
 
-[Download Velocity](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip),
+[Download Velocity](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip),
 include it on your page, then read the documentation for how to use it. If
 moving over from jQuery animations, then it will work for most situations by
 simply changing `.animate` to `.velocity`.
